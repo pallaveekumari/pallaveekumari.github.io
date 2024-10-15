@@ -33,7 +33,7 @@ const Intro = () => {
         
         <a href={Resume} download>
           <button onClick={()=>{
-            window.open("https://drive.google.com/file/d/1oksAzz9dgu7gs7aLprqChb7Q9GabYWCH/view?usp=sharing","_blank")
+            window.open("https://drive.google.com/file/d/1uqwUY2EqCgwhROlYAG649O-66hcmdsIr/view?usp=sharing","_blank")
           }}className="button s-button">Download Resume</button>
         </a>
         <div className="i-icons">
