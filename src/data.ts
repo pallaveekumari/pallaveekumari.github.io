@@ -7,7 +7,8 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/pallavee-kumari-493338230/",
   // Resume lives on Google Drive: replace the file in Drive (Manage versions) and every link stays the same
   resume: "https://drive.google.com/file/d/1vAXwm1b65d_NxJrf6eyc4ifIh3abaodi/view?usp=sharing",
-  photo: "/assets/pallavee.jpeg",
+  photoDark: "/assets/portrait-dark.jpg",   // shown in dark mode
+  photoLight: "/assets/portrait-light.jpg", // shown in light mode
 };
 
 export const STATS = [
@@ -216,8 +217,8 @@ export const EXPERIENCE = [
     org: "Razorpay",
     place: "Remote",
     points: [
-      "Built a full-stack service with React, Node.js and MongoDB; added one-way and two-way SSL.",
-      "Set up monitoring and alerts with Datadog, Grafana and Prometheus.",
+      "Worked on an internal full-stack tool with React, Node.js and MongoDB. Helped add one-way and two-way SSL for secure data transfer.",
+      "Helped set up monitoring and alerts using Datadog, Grafana and Prometheus.",
     ],
     tags: ["React", "Node.js", "SSL", "Grafana", "Prometheus"],
   },
@@ -243,7 +244,7 @@ export const EARLIER = [
 ];
 
 export const SKILLS = [
-  { group: "Backend", items: ["Java", "Spring Boot", "Node.js", "Express", "REST APIs", "JWT", "Microservices", "Caching", "Cron Jobs"] },
+  { group: "Backend", items: ["Java", "Spring Boot", "Node.js", "Express", "REST APIs", "JWT", "Caching", "Cron Jobs"] },
   { group: "Data", items: ["MySQL", "MongoDB", "Flyway", "Schema Design"] },
   { group: "Web", items: ["React", "Next.js", "Angular", "TypeScript", "Redux", "Material UI", "Chakra UI", "Chart.js"] },
   { group: "Mobile", items: ["Flutter", "Dart", "Provider", "GoRouter", "Firebase", "Push Notifications"] },
