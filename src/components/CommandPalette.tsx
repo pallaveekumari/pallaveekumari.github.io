@@ -18,7 +18,7 @@ export function CommandPalette({ open, setOpen, onCase, onCopy }: {
     { label: "Go to Earlier projects", hint: "section", run: () => scrollToId("earlier") },
     ...CASES.map((c) => ({ label: `Case study: ${c.title}`, hint: "work", run: () => onCase(c) })),
     { label: "Switch light / dark mode", hint: "theme", run: () => toggleTheme() },
-    { label: "Download resume", hint: "pdf", run: () => window.open(PROFILE.resume, "_blank", "noopener") },
+    { label: "Open resume", hint: "drive", run: () => window.open(PROFILE.resume, "_blank", "noopener") },
     { label: "Copy email address", hint: "contact", run: onCopy },
     { label: "Open LinkedIn", hint: "link", run: () => window.open(PROFILE.linkedin, "_blank", "noopener") },
     { label: "Open GitHub", hint: "link", run: () => window.open(PROFILE.github, "_blank", "noopener") },

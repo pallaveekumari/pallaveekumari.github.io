@@ -86,7 +86,7 @@ export function Hero({ ready }: { ready: boolean }) {
               </Magnetic>
               <Magnetic>
                 <a className="btn btn-ghost" href={PROFILE.resume} target="_blank" rel="noopener">
-                  <span className="fill" /> Resume <span className="arrow">↓</span>
+                  <span className="fill" /> Resume <span className="arrow">↗</span>
                 </a>
               </Magnetic>
             </div>

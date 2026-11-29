@@ -5,7 +5,8 @@ export const PROFILE = {
   email: "pallaveeratnakar1714@gmail.com",
   github: "https://github.com/pallaveekumari",
   linkedin: "https://www.linkedin.com/in/pallavee-kumari-493338230/",
-  resume: "/assets/Pallavee_Kumari_Resume.pdf",
+  // Resume lives on Google Drive: replace the file in Drive (Manage versions) and every link stays the same
+  resume: "https://drive.google.com/file/d/1vAXwm1b65d_NxJrf6eyc4ifIh3abaodi/view?usp=sharing",
   photo: "/assets/pallavee.jpeg",
 };
 
