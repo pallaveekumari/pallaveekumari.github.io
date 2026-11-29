@@ -20,7 +20,7 @@ It covers my work across backend (Spring Boot), web (Next.js, Angular) and mobil
 - **Project carousel:** drag, swipe, trackpad, arrow buttons or keyboard. Each card opens a full case study with a shared-element animation (Framer Motion).
 - **Light / dark mode:** circle-reveal transition (View Transitions API), remembered between visits, dark by default.
 - **Custom cursor:** smooth trailing ring with "VIEW" / "DRAG" states.
-- **⌘K quick menu:** jump to any section, open a case study, switch theme, download the resume.
+- **⌘K quick menu:** jump to any section, open a case study, switch theme, open the resume.
 - **Accessible:** respects "reduce motion", keyboard friendly, works on mobile.
 - **Fast:** about 190 KB gzipped on first load; the 3D scene loads lazily.
 
@@ -51,7 +51,7 @@ src/
   components/        Hero, About, Experience, Work (carousel), CaseModal, Skills, Contact, ...
   lib/               smooth scroll, theme
   styles/global.css  design tokens, light + dark themes
-public/              photo, resume, project screenshots
+public/              photo, project screenshots
 ```
 
 To update the content, edit `src/data.ts`, then run `npm run deploy`.
